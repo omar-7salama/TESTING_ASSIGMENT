@@ -19,7 +19,7 @@ jobs:
           distribution: 'temurin'
 
       - name: Run TestNG Tests
-        run: mvn test -Dsurefire.suiteXmlFiles=src/test/resources/Handson4.xml
+        run: mvn test -Dsurefire.suiteXmlFiles=src/test/resources/Test4.xml
 
       - name: Upload Reports
         uses: actions/upload-artifact@v4
