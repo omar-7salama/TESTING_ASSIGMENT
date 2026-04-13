@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Suite">
+    <test name="TestNGTests">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="LoginTesting"/>
+            <class name="EX3"/>
+        </classes>
+    </test>
+</suite>

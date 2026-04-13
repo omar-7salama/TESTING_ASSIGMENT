@@ -1,0 +1,15 @@
+<suite name="CrossBrowser" parallel="tests" thread-count="2">
+    <test name="ChromeTest">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="LoginTesting"/>
+        </classes>
+    </test>
+
+    <test name="FoxTest">
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="LoginTesting"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,12 @@
+<suite name="RegressionOnly">
+    <test name="RegressionTests">
+        <groups>
+            <run>
+                <include name="Regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="EX3"/>
+        </classes>
+    </test>
+</suite>
